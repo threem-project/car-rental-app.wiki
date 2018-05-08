@@ -7,7 +7,7 @@
 
 We style it using a _Sidebar page, within which other pages and chapter titles are placed as follows:
 
-![editing the sidebar](/resources/images/wiki_editing_sidebar.jpg)
+![test](https://github.com/threem-project/car-rental-app/wiki/resources/images/wiki_editing_sidebar.jpg)
 
 ### 3. Updating this Wiki
 
