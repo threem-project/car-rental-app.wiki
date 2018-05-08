@@ -1,8 +1,8 @@
-## Information for the team:
-
 ### 1. Learn the Markdown styling techniques
 
 There are various edit modes you can choose in order to style your text, the default being the **[Markdown](https://guides.github.com/features/mastering-markdown/#what)** syntax. Just read the [manual](https://guides.github.com/features/mastering-markdown/) ;)
+
+[wiki_edit_mode_dropdown_list]
 
 ### 2. Editing the main menu / sidebar
 
