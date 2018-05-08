@@ -3,7 +3,7 @@
 * [Home](https://github.com/threem-project/car-rental-app/wiki)
 * [Placeholder Page #1](https://github.com/threem-project/car-rental-app/wiki/Placeholder-Page-%231)
 
-**Tools & Howto's**
+**Tools**
 
 * [Using this Wiki](https://github.com/threem-project/car-rental-app/wiki/Using-this-Wiki)
 * [Placeholder Page #2](https://github.com/threem-project/car-rental-app/wiki/Placeholder-Page-%232)
