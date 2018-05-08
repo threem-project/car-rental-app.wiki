@@ -7,17 +7,16 @@
 
 We style it using a _Sidebar page, within which other pages and chapter titles are placed as follows:
 
-[pic]
+![editing the sidebar](/resources/images/wiki_editing_sidebar.jpg)
 
-### 3. Updating the Wiki
+### 3. Updating this Wiki
 
 You can do it in two ways:
-* Through the web browser
-* By cloning wiki like any other repo `git clone https://github.com/threem-project/car-rental-app.wiki.git` and editing it locally. Commit as usual. You can work with branches, but only changes pushed to `master` will be online.
+* Live, through the web browser
+* By cloning the wiki like you would any other repo: `git clone https://github.com/threem-project/car-rental-app.wiki.git` and editing it locally. Commit as usual. You can work with branches, but only changes pushed to `master` will be online.
 
-### 4. Media
+### 4. Images, documents and other attachments
 
-You can 
-
-Where to store images & files for wiki, in a 2nd repo within this project or subfolder of car-rental-app repo? Dropbox?
-Decision: editing Wiki only online or chose to clone it and pull/push just like any other repo?
+Put all files into `/resources` folder (or sub-folders) of the wiki repo. After pushing to master, you can embed them using the relative path as URL, e.g.:  
+`/resources/images/image.jpg`  
+`/resources/documents/requirements.pdf`
