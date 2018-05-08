@@ -42,7 +42,7 @@ car-rental-app.wiki
 │           ...
 ```
 
-Put all files into respective folders. This can only be done with a locally cloned repo. After pushing changes to master, you can embed the files here using their relative path e.g. `../resources/images/image1.jpg`
+Put all files into respective folders. This can only be done with a locally cloned repo. After pushing changes to master, you can embed the files here using their relative path e.g. `/resources/images/image1.jpg`
 
 Images:  
 
