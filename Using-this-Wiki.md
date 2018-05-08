@@ -14,7 +14,9 @@ Edit locally, commit as usual. You can work with branches, but only changes push
 
 ### 4. Editing Table of content (right-side menu)
 We style it using a _Sidebar page:
-![illustration regarding editing the sidebar](https://github.com/threem-project/car-rental-app/wiki/resources/images/wiki_editing_sidebar.jpg)
+![illustration regarding editing the sidebar](https://github.com/threem-project/car-rental-app/wiki/resources/images/wiki_editing_sidebar.jpg)  
+
+[[resources/images/wiki_editing_sidebar.jpg]]
 
 ### 5. Images, documents and other attachments
 Our wiki repo structure is:
