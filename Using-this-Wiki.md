@@ -1,4 +1,4 @@
-### 1. Updating this Wiki
+### 1. Updating
 You can do this in two ways:
 * In a web browser
 * By cloning the wiki like any other repo:  
