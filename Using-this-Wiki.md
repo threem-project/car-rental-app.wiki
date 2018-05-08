@@ -14,8 +14,6 @@ Edit locally, commit as usual. You can work with branches, but only changes push
 
 ### 4. Editing Table of content (right-side menu)
 We style it using a _Sidebar page:
-![illustration regarding editing the sidebar](https://github.com/threem-project/car-rental-app/wiki/resources/images/wiki_editing_sidebar.jpg)  
-
 [[resources/images/wiki_editing_sidebar.jpg]]
 
 ### 5. Images, documents and other attachments
@@ -46,8 +44,13 @@ car-rental-app.wiki
 
 Put all files into respective folders. This can only be done with a locally cloned repo. After pushing changes to master, you can embed the files here using their relative path e.g. `../resources/images/image1.jpg`
 
+Images:  
+
 Example Markdown syntax (relative path):  
-`![alt text](../resources/images/imagename.jpg)`  
-<span style="color:red">doesn't work!</span>  
+`[[resources/images/image1.jpg|alt text]]`  
 Example Markdown syntax (absolute path):  
-`![alt text](https://github.com/threem-project/car-rental-app/wiki/resources/images/imagename.jpg)`
+`![alt text](https://github.com/threem-project/car-rental-app/wiki/resources/images/image1.jpg)`
+
+Files:  
+
+...
