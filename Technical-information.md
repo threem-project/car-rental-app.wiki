@@ -16,7 +16,7 @@ Lombok, Sonarcube? testing -> JUNit..
 
 ## 2. Architecture
 Lorem ipsum bla bla bla...  
-[[resources/images/objects_and_layers.png|obl]  
-[[resources/images/project_structure.png|ps]
+[[resources/images/objects_and_layers.png]]  
+[[resources/images/project_structure.png]]
 
 ## 3. Branching strategy
