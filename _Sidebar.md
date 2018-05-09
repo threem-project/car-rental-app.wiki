@@ -1,18 +1,13 @@
 **Start** 
 
 * [Home](https://github.com/threem-project/car-rental-app/wiki)
-* [Wiki Manual](https://github.com/threem-project/car-rental-app/wiki/Using-this-Wiki)
-* [Placeholder Page #1](https://github.com/threem-project/car-rental-app/wiki/Placeholder-Page-%231)
+* [Wiki Manual](https://github.com/threem-project/car-rental-app/wiki/Wiki-Manual)
 
 **Car Rental App** 
 
-* [Introduction](..)
-* [Technologies used](..)
-* [Requirements](..)
-* [Installation](..)
-* [Functionalities](..)
-* [FAQ](..)
-
-**Placeholder Chapter** 
-
-* [Placeholder Page #3](https://github.com/threem-project/car-rental-app/wiki/Placeholder-Page-%233)
+* [Introduction](https://github.com/threem-project/car-rental-app/wiki/Introduction)
+* [Technologies used](https://github.com/threem-project/car-rental-app/wiki/Technologies-used)
+* [Requirements](https://github.com/threem-project/car-rental-app/wiki/Requirements)
+* [Installation](https://github.com/threem-project/car-rental-app/wiki/Installation)
+* [Functionalities](https://github.com/threem-project/car-rental-app/wiki/Functionalities)
+* [FAQ](https://github.com/threem-project/car-rental-app/wiki/FAQ)
