@@ -1,1 +1,1 @@
-General information about the app
+Car Rental App - What it is 
