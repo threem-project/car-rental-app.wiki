@@ -14,7 +14,8 @@ Lombok, Sonarcube? testing -> JUNit..
 
 ## 2. Architecture  
   
-Objects and layers 
+Objects and layers  
+
 [[resources/images/objects_and_layers.png]]  
   
 Project structure
