@@ -12,6 +12,8 @@ Edit locally, commit as usual. You can work with branches, but only changes push
 
 ### 3. Useful tags & style syntax
 * New line -> double space at end of line + `Enter`
+* Heading anchors -> add `-` characters between each word in the heading and use a link like this:  
+`[create an anchor](#anchors-in-markdown)`
 
 ### 4. Editing Table of content (right-side menu)
 We style it using a _Sidebar page:
