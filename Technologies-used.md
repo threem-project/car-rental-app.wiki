@@ -1,1 +1,0 @@
-Description of technologies and the design approach (Spring, Hibernate, MySQL, MVC etc..)
