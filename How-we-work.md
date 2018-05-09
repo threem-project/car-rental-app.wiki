@@ -1,0 +1,1 @@
+Do we write here about our dailies? Trello? meet-ups?
