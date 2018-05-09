@@ -22,7 +22,7 @@ Our wiki repo structure is:
 ```
 car-rental-app.wiki
 │   Home.md
-│   Using-this-Wiki.md    
+│   Wiki-Manual.md    
 │   ...    
 │
 └───resources
@@ -44,11 +44,13 @@ car-rental-app.wiki
 
 Put all files into respective folders. This can only be done with a locally cloned repo. After pushing changes to master, you can embed the files here using their relative path e.g. `/resources/images/image1.jpg`
 
-Images:  
+**Example Markdown syntax:**
 
-Example Markdown syntax (relative path):  
+Embedding images 
+
+Relative path:  
 `[[resources/images/image1.jpg|alt text]]`  
-Example Markdown syntax (absolute path):  
+Absolute path:  
 `![alt text](https://github.com/threem-project/car-rental-app/wiki/resources/images/image1.jpg)`
 
 Files:  
