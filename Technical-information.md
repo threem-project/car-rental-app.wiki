@@ -1,7 +1,7 @@
 # Technical information
 
 1. Tools & Technologies
-2. Architecture
+2. Software Architecture
 3. Branching strategy
 
 
@@ -15,6 +15,8 @@ JAVA 8, Spring, Hibernate, MySQL, Tomcat, H2, Angular?..
 Lombok, Sonarcube? testing -> JUNit..
 
 ## 2. Architecture
-Marek's image with controllers, dto etc?
+Lorem ipsum bla bla bla...
+[[resources/images/objects_and_layers.png]
+[[resources/images/project_structure.png]
 
 ## 3. Branching strategy
