@@ -47,4 +47,4 @@ where XX is the Trello task numer.
   
 ## 4. Database Model
 
-[@miszalemko - put your scheme here?]
+[[resources/images/database_model_v3.png]]  
