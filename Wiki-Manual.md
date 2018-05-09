@@ -6,8 +6,9 @@ You can do this in two ways:
 Edit locally, commit as usual. You can work with branches, but only changes pushed to `master` will be online. This is the **only** way to add images or files to the Wiki.
 
 ### 2. Useful links:
-* [**GitHub Wikis** Documentation](http://help.github.com/articles/about-github-wikis/)
-* [**Markdown** text styling](https://guides.github.com/features/mastering-markdown/)
+* [GitHub Wiki documentation](http://help.github.com/articles/about-github-wikis/)
+* [Markdown - basics](https://guides.github.com/features/mastering-markdown/)  
+* [Markdown - Tips & tricks](https://github.com/adam-p/markdown-here/wiki/Tips-and-Tricks)
 
 ### 3. Useful tags & style syntax
 * New line -> double space at end of line + `Enter`
