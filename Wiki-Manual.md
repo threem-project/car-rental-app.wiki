@@ -42,17 +42,13 @@ car-rental-app.wiki
 │           ...
 ```
 
-Put all files into respective folders. This can only be done with a locally cloned repo. After pushing changes to master, you can embed the files here using their relative path e.g. `/resources/images/image1.jpg`
+Put all files into respective folders. This can only be done with a locally cloned repo. After pushing changes to master, you can embed the files here using their relative paths e.g. `/resources/images/image1.jpg`
 
 **Example Markdown syntax:**
 
-Embedding images 
-
-Relative path:  
+Embedding image (relative path)  
 `[[resources/images/image1.jpg|alt text]]`  
-Absolute path:  
-`![alt text](https://github.com/threem-project/car-rental-app/wiki/resources/images/image1.jpg)`
-
-Files:  
-
-[File](resources/files/placeholder.txt "test") 
+Embedding image (absolute path)  
+`![alt text](https://github.com/threem-project/car-rental-app/wiki/resources/images/image1.jpg)` 
+Embedding a file (relative path)  
+`[Link text](resources/files/doc2.txt "file description")`
