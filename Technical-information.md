@@ -29,6 +29,7 @@ Lorem ipsum bla bla bla...
 
 **Production Branch** - _master_, protected, not possible to make direct push  
 **Development Branch** - _develop_, protected, not possible to make direct push  
+ 
 [[resources/images/gitflow.png]]
 
 ### Guidelines
