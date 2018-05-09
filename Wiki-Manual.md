@@ -55,4 +55,4 @@ Absolute path:
 
 Files:  
 
-[File](files/placeholder.txt "test") 
+[File](resources/files/placeholder.txt "test") 
