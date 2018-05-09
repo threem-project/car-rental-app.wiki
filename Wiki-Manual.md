@@ -46,9 +46,9 @@ Put all files into respective folders. This can only be done with a locally clon
 
 **Example Markdown syntax:**
 
-Embedding image (relative path)  
+* Embedding image (relative path)  
 `[[resources/images/image1.jpg|alt text]]`  
-Embedding image (absolute path)  
+* Embedding image (absolute path)  
 `![alt text](https://github.com/threem-project/car-rental-app/wiki/resources/images/image1.jpg)` 
-Embedding a file (relative path)  
+* Embedding a file (relative path)  
 `[Link text](resources/files/doc2.txt "file description")`
