@@ -7,12 +7,12 @@
 
 ## 1. Tools & Technologies
 
-**Tools**
+**Tools**  
 IntelliJ IDEA, GitBash..
 
-**Technologies**
-JAVA 8, Spring, Hibernate, MySQL, Tomcat, Angular?..
-Lombok, Sonarcube? testing -> JUNit
+**Technologies**  
+JAVA 8, Spring, Hibernate, MySQL, Tomcat, H2, Angular?..
+Lombok, Sonarcube? testing -> JUNit..
 
 ## 2. Architecture
 Marek's image with controllers, dto etc?
