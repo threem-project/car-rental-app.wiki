@@ -1,5 +1,3 @@
-# Technical information
-
 1. Tools & Technologies
 2. Software Architecture
 3. Branching strategy
