@@ -1,1 +1,0 @@
-Technical requirements to deploy the software
