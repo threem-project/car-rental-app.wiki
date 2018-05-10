@@ -12,8 +12,8 @@ Edit locally, commit as usual. You can work with branches, but only changes push
 
 ### 3. Useful tags & style syntax
 * New line -> double space at end of line + `Enter`
-* Heading anchors -> To create an anchor to a heading in github flavored markdown. Add - characters between each word in the heading and wrap the value in parens (#some-markdown-heading) so your link should look like so:  
-`[link text](#heading-text)`
+* Heading anchors -> To create an anchor to a heading add "-" characters between each word in the heading and wrap the value in brackets (#some-heading-text), so your link should look like: `[link text](#heading-text)`.  
+Special characters are removed, so heading "Tips & tricks" will be linked by `[link text](#tips--tricks)`.
 
 ### 4. Editing Table of content (right-side menu)
 We style it using a _Sidebar page:

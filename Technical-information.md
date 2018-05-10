@@ -1,7 +1,9 @@
-1. Tools & Technologies
-2. Software Architecture
-3. Branching strategy
+## Contents
 
+1. [Tools & Technologies](#1-tools--technologies)
+2. [Software Architecture](#2-software-architecture)
+3. [Branching strategy](#3-branching-strategy)
+4. [Database Model](#4-database-model)
 
 ## 1. Tools & Technologies
 
@@ -25,3 +27,24 @@ Lombok, Sonarcube? testing -> JUNit..
 Lorem ipsum bla bla bla...  
 
 ## 3. Branching strategy
+
+**Production Branch** - _master_, protected, not possible to make direct push  
+**Development Branch** - _develop_, protected, not possible to make direct push  
+ 
+[[resources/images/gitflow.png]]
+
+### Guidelines
+
+1. Whenever you start working on a new piece of code (or refactoring), you must have a Trello task number first.
+2. Create a new branch named like  
+`feature/#XX_functionality_description`  
+`hotfix/#XX_fix_description`  
+where XX is the Trello task numer.
+3. Commit/push/commit/push/commit/push till the break of dawn.
+4. Do a pull request to _develop_ branch.
+5. Another team member will review your code and accept/reject.
+6. Never push code without unit tests!  
+  
+## 4. Database Model
+
+[[resources/images/database_model_v3.png]]  
