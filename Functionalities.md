@@ -16,10 +16,11 @@ Access to particular functionalities of the application and what the user sees d
 
 ### 2. Company Information  
 
-Data like company name, owner, address, domain name & logo.
+
+Data like company name, owner, address, domain name & logo, initially provided during [installation](https://github.com/threem-project/car-rental-app/wiki/Installation).
 
 * **Modification** (_Owner_)  
-Can edit some of the information, which was initially provided during the installation.
+Can edit some of the information.
 
 ### 3. Branch Management
 * **Creation** (_Owner_)  
