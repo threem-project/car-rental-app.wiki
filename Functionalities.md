@@ -63,7 +63,7 @@ Can modify car information in the system, e.g.
   * update status like: _in_use_, _available_, _in_repair_, _retired_, _other_..
   * leave a comment like _"Engine being repaired"_.  
   
-\- Cars are not assigned to any specific branch.
+\- Cars are not assigned to any specific branch.  
 \- Customer can return a car to a different branch then the one he took it from (for an additional fee).
 
 ### 6. Customer Management  
