@@ -10,24 +10,27 @@
 
 ### 1. User Roles
 
-Access to particular functionalities of the application and what the user sees depends on the assigned _role_.
+Access to particular functionalities of the application and what the user sees depends on the assigned _role(s)_.
 
 [DESCRIPTION & TABLE HERE]
 
 ### 2. Company Information  
-[DESCRIPTION & FEATURES HERE]
 
-* **Modification** (_Owner, Administrator_)  
-Can edit some of the information, which was initially provided during the installation, like: company address, name, domain, name of owner etc. (DB: main_office table).
+Data like company name, owner, address, domain name & logo.
 
-### 3. Branch Management  
-[DESCRIPTION & FEATURES HERE]
+* **Modification** (_Owner_)  
+Can edit some of the information, which was initially provided during the installation.
 
+### 3. Branch Management
 * **Creation** (_Owner_)  
 Can create a new company branch.  
   
 * **Modification** (_Owner, Administrator, Manager_)  
-Can modify branch information.
+Can modify branch information.  
+  
+\- Each branch has assigned employees (list)  
+\- Each branch has a manager  
+\- Each branch has a list of cars available on-site for any given date
 
 ### 4. Employee Management  
 [DESCRIPTION & FEATURES HERE]
@@ -43,7 +46,8 @@ Can modify:
   * all information on other employee's account  
 
 ! Not good, needs re-thinking. We don't want _Manager_ to be able to change information of _Owner_.  
-  
+
+    
 * **Modification** (_Employee_)  
 Can modify some information on own account.
 
@@ -57,7 +61,10 @@ Can add a new car to the company fleet.
 Can modify car information in the system, e.g.  
   * update mileage based on odometer reading
   * update status like: _in_use_, _available_, _in_repair_, _retired_, _other_..
-  * leave a comment like _"Engine being repaired"_.
+  * leave a comment like _"Engine being repaired"_.  
+  
+\- Cars are not assigned to any specific branch.
+\- Customer can return a car to a different branch then the one he took it from (for an additional fee).
 
 ### 6. Customer Management  
 [DESCRIPTION & FEATURES HERE]
