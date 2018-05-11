@@ -46,5 +46,5 @@ where XX is the Trello task numer.
 6. Never push code without unit tests!  
   
 ## 4. Database Model
-
-[[resources/images/database_model_v3.png]]  
+Actual DB model version is 3.1
+[[resources/images/database_model_v3.1.png]]  
