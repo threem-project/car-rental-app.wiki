@@ -8,7 +8,15 @@ As of now, this Academic Project is early development phase. Since, this applica
 * MySQL database, with clean fresh schema and user with proper CRUD grants
 
 ### Installation guide
-#### Database Connection
+#### Database
+* Prepare MySQL DB and create user granted for CRUD operations for this DB
 * Go to the application.properties and comment whole H2 configuration section
 * Enable MySQL connection by UNCOMMENTING MySQL configuration section
+* Set proper db url for connection
 * Make sure that username and password are set correctly (check corresponding properties)
+
+#### Initialization
+* Run application
+* If connection with DB works, application will start and all db tables will be created correctly
+* Open web browser and navigate to the http://localhost:8080/install and send proper JSON (for details, use swagger explanation of this endpoint on http://localhost:8080/documentation
+* DB will be initialized and application is ready for usage and customer configuration
