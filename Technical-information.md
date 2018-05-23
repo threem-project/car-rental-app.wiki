@@ -44,5 +44,8 @@ where XX is the Trello task numer.
 6. Never push code without unit tests!  
   
 ## 4. Database Model
-Actual DB model version is 3.1
-[[resources/images/database_model_v3.1.png]]  
+Actual DB model version is 4
+[[resources/images/database_model_v4.png]]
+
+## 5. Endpoints specifications
+https://app.swaggerhub.com/apis/threeM/car-rental-app-API/1.0.0#/
