@@ -23,9 +23,7 @@ Lombok, Sonarcube? testing -> JUNit..
 ### Project structure  
 
 [[resources/images/project_structure.png]]  
-  
-Lorem ipsum bla bla bla...  
-
+   
 ## 3. Branching strategy
 
 **Production Branch** - _master_, protected, not possible to make direct push  
