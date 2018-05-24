@@ -1,6 +1,10 @@
-* Version 1 (2018-05-14) - initial draft, considering only Customer Context
-* Version 2 (2018-05-21) - implemented Employee Context
-* Version 3 (2018-05-21) - some minor updates for the above
-* Version 4 (2018-05-23) - extended Employee Context in terms of Bookings and Customers management
+* Version 1 - initial draft, considering only Customer Context
+(2018-05-14)
+* Version 2 - implemented Employee Context
+(2018-05-21)
+* Version 3 - some minor updates for the above
+(2018-05-21)
+* Version 4 - extended Employee Context in terms of Bookings and Customers management
+(2018-05-23)
 
 * Current version as html - link
