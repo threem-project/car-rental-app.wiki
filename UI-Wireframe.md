@@ -1,3 +1,5 @@
+In order to properly open the *.epgz files which contains source of the wireframes, please navigate to the Pencil Wireframe Project and download newest available version of their tool ([link](https://pencil.evolus.vn/Downloads.html))
+
 * [Version 1](https://github.com/threem-project/car-rental-app/wiki/resources/files/car-rental-v1.epgz)
    * Initial draft, considering only Customer Context 
    * Modified 2018-05-14
