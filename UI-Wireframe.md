@@ -1,5 +1,5 @@
-* Version 1 - initial draft, considering only Customer Context
-(2018-05-14)
+* Version 1
+   * initial draft, considering only Customer Context (2018-05-14)
 * Version 2 - implemented Employee Context
 (2018-05-21)
 * Version 3 - some minor updates for the above
