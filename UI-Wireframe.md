@@ -11,4 +11,4 @@
    * Extended Employee Context in terms of Bookings and Customers management
    * Modified 2018-05-23
 
-* Current version as html - link
+* [Current version as html](https://github.com/threem-project/car-rental-app/wiki/resources/ui_wireframe/index.html)
