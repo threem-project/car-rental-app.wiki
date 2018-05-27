@@ -5,7 +5,7 @@ This Project has been started as an Academic Project. Proud authors of this piec
 * Michał Lemko - [LinkedIn profile](https://www.linkedin.com/in/miszalemko/)
 * Marek Juszczak - [LinkedIn profile](https://www.linkedin.com/in/marek-juszczak-33051a30/)
 
-Official a'la Scrum a'la Kanban :-) Trello board has been published under the [this link](https://trello.com/b/J73VPN1s). Feel free to go there and check why this Project will be so awsome (hopefuly...)
+Official a'la Scrum a'la Kanban :-) Trello board has been published under [here](https://trello.com/b/J73VPN1s). Feel free to go there and check why this Project will be so awsome (hopefuly...)
 
 ***
 
