@@ -8,7 +8,6 @@
 * [How we work](https://github.com/threem-project/car-rental-app/wiki/How-we-work)
 * [Technical information](https://github.com/threem-project/car-rental-app/wiki/Technical-information)
 * [QueryDSL](https://github.com/threem-project/car-rental-app/wiki/QueryDSL)
-   * bla bla
 
 **Car Rental App** 
 
