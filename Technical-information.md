@@ -4,7 +4,7 @@
 2. [Software Architecture](#2-software-architecture)
 3. [Branching strategy](#3-branching-strategy)
 4. [Database Model](#4-database-model)
-5. [Endpoints specifications] (#5-endpoints-specification)
+5. [Endpoints specification](#5-endpoints-specification)
 
 ## 1. Tools & Technologies
 
@@ -13,7 +13,7 @@ IntelliJ IDEA, GitBash..
 
 **Technologies**  
 JAVA 8, Spring, Hibernate, MySQL, Tomcat, H2, Angular?..
-Lombok, Sonarcube? testing -> JUNit..
+Lombok, Sonarqube? testing -> JUNit..
 
 ## 2. Architecture  
   
@@ -48,5 +48,5 @@ where XX is the Trello task numer.
 Actual DB model version is 4
 [[resources/images/database_model_v4.png]]
 
-## 5. Endpoints specifications
+## 5. Endpoints specification
 https://app.swaggerhub.com/apis/threeM/car-rental-app-API/1.0.0#/
