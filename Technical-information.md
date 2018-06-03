@@ -4,6 +4,7 @@
 2. [Software Architecture](#2-software-architecture)
 3. [Branching strategy](#3-branching-strategy)
 4. [Database Model](#4-database-model)
+5. [Endpoints specifications] (#5-endpoints-specification)
 
 ## 1. Tools & Technologies
 
