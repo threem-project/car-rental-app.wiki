@@ -5,6 +5,7 @@ In order to be able to properly use QueryDSL, just after clonning this repo (or 
 3. In maven console type following command: `mvn -X generate-sources`
 4. After maven finish it's job, verify that maven generated directory target\generated-source\...  where instead of `...` You should find apropriate directory structure reflecting Your entites packages
 5. Go to IntelliJ top navigation bar and navigate to `File > Project Structure > Modules`. In the middle of the screen pane, drill down `target > generated-sources` (make sure, You've clicked exactly on the `generated-sources` and click `Mark as: Source` like on the screen below.
+[[resources/images/queryDslManualScreen1.png]]  
 6 Click ok to close.
 ---
 Since now, all querydsl specific products (i.e. QEmployeeEntity.class) should not be considered by IntelliJ as non existing, as it was generated
