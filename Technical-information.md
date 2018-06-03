@@ -19,7 +19,7 @@ Lombok, Sonarqube? testing -> JUNit..
   
 ### Objects and layers  
 
-
+[[resources/images/objects_and_layers.png]]  
   
 ### Project structure  
 
