@@ -13,13 +13,13 @@ IntelliJ IDEA, GitBash..
 
 **Technologies**  
 JAVA 8, Spring, Hibernate, MySQL, Tomcat, H2, Angular?..
-Lombok, Sonarcube? testing -> JUNit..
+Lombok, Sonarqube? testing -> JUNit..
 
 ## 2. Architecture  
   
 ### Objects and layers  
 
-[[resources/images/objects_and_layers.png]]  
+
   
 ### Project structure  
 
