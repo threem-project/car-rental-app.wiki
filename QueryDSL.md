@@ -9,6 +9,7 @@ In order to be able to properly use QueryDSL, just after cloning this repo (or p
 6. To save changes click `OK` in IntelliJ.
 ---
 From that moment all querydsl specific products (i.e. QEmployeeEntity.class) should not be considered by IntelliJ as non existent, as they were generated.
+
 ---
 Implementation of QueryDSL in our Project has been done base on:
 * [DZone QueryDSL Tutorial](https://dzone.com/articles/spring-data-series-part-3-typesafe-query)
