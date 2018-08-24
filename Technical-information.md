@@ -23,7 +23,7 @@ Lombok, Sonarqube? testing -> JUNit..
   
 ### Project structure  
 
-[[resources/images/project_structure.png]]  
+![](resources/images/project_structure.png)  
    
 ## 3. Branching strategy
 
